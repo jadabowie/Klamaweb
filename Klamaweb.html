@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KLAMA – Comparsa del Carnaval de Barranquilla</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#nosotros" class="nav-logo">
+<img src="imagenes/LOGOTIPO PNG BLANCO.png" alt="KLAMA danza">
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#nosotros">Acerca de nosotros</a></li>
+    <li><a href="#nuestra-trayectoria">Historia</a></li>
+    <li><a href="#merch-header">Merch</a></li>
+    <li><a href="#" onclick="openModal(event)" class="btn-register">Inscribete</a></li>
+  </ul>
+</nav>
+
+<!-- HERO / NOSOTROS -->
+<section id="nosotros">
+  <div class="hero-bg-pattern"></div>
+  <!-- Decorative shapes -->
+  <div class="float-shape float-anim" style="width:300px;height:300px;background:var(--purple);top:10%;right:5%;"></div>
+  <div class="float-shape" style="width:200px;height:200px;background:var(--green);bottom:15%;left:2%;animation:float 8s ease-in-out infinite 2s;"></div>
+
+  <div class="hero-inner">
+    <div class="hero-tag">✦ Carnaval de Barranquilla</div>
+    <h1 class="hero-title">
+      <span class="accent-purple">COMPARSA KLAMA</span>
+    </h1>
+    <p class="hero-subtitle">La comparsa que lleva más de 26 años bailando la memoria de África en el corazón del Carnaval más grande de Colombia.</p>
+
+    <!-- Gallery -->
+    <div class="gallery-grid">
+      <div class="gallery-item g-main">
+        <img src="imagenes/IMG1.jpg" alt="KLAMA en escena – espectáculo principal">
+      </div>
+      <div class="gallery-item">
+        <img src="imagenes/IMG2.jpg" alt="KLAMA bailarinas en el carnaval">
+      </div>
+      <div class="gallery-item">
+        <img src="imagenes/IMG3.jpg" alt="KLAMA performance">
+      </div>
+      <div class="gallery-item">
+        <img src="imagenes/IMG4.jpg" alt="KLAMA danza">
+      </div>
+      <div class="gallery-item">
+        <img src="imagenes/IMG5.jpg" alt="KLAMA escena carnaval">
+      </div>
+    </div>
+
+    <!-- Info cards -->
+    <div class="info-row">
+      <div class="info-card card-ctx">
+        <div class="info-card-label">01 · Contextualización</div>
+        <h3>¿Quiénes somos?</h3>
+        <p>
+          <strong>KLAMA</strong> es una comparsa del Carnaval de Barranquilla con más de <strong>26 años de trayectoria</strong>, fundada por <strong>Wilman Pallares</strong>, que surgió como un proyecto de danza intercolegial. El nombre de KLAMA nace de una danza de <strong>origen Africano</strong> vinculada a los ritos de <strong>iniciación de la pubertad</strong> y se caracteriza por ser un baile ritual realizado por mujeres jóvenes, simbolizando su <strong>transición a la edad adulta</strong>. Los movimientos en la danza KLAMA se centran en la gracia, la <strong>fertilidad</strong> y la transición de la pubertad, marcando la madurez y preparación para el matrimonio.
+        </p>
+      </div>
+      <div class="info-card card-sym">
+        <div class="info-card-label">02 · Simbología de la Danza</div>
+        <h3>Un viaje sagrado</h3>
+        <p>
+          La danza KLAMA simboliza el <strong>viaje sagrado de la niñez a la madurez femenina</strong>. A través de movimientos fluidos y elegantes, las jóvenes no solo demuestran su gracia física, sino que proyectan su <strong>fertilidad</strong>, su preparación para el matrimonio y su nuevo estatus de responsabilidad ante la comunidad. Cada paso rítmico actúa como un lenguaje simbólico que honra a los ancestros y reafirma la identidad cultural, convirtiendo el cuerpo de la bailarina en un <strong>testimonio vivo de la continuidad</strong> y la vitalidad de su pueblo.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORIA -->
+<section id="historia">
+  <div class="historia-inner">
+    <div class="section-tag tag-purple" id="nuestra-trayectoria">Nuestra trayectoria</div>
+    <h2 class="section-title">La historia<br>de KLAMA</h2>
+
+    <div class="historia-layout">
+      <!-- Timeline -->
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="t-dot t-dot-purple"></div>
+            <div class="t-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="t-year">Circa 1998</div>
+            <div class="t-title">Nacimiento de la comparsa</div>
+            <p class="t-desc">Wilman Pallares funda KLAMA como proyecto de danza intercolegial en Barranquilla, inspirándose en una danza de origen africano vinculada a los ritos de iniciación femenina.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="t-dot t-dot-green"></div>
+            <div class="t-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="t-year">Primeros años</div>
+            <div class="t-title">Del colegio al carnaval</div>
+            <p class="t-desc">Lo que comenzó como un proyecto educativo crece para convertirse en una de las comparsas más reconocidas del Carnaval de Barranquilla, Patrimonio Oral e Inmaterial de la Humanidad.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="t-dot t-dot-yellow"></div>
+            <div class="t-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="t-year">Expansión</div>
+            <div class="t-title">Consolidación artística</div>
+            <p class="t-desc">KLAMA desarrolla su propia identidad visual y coreográfica, incorporando vestuarios elaborados, plumas doradas y efectos escénicos que la distinguen en el desfile de comparsas.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="t-dot t-dot-purple"></div>
+            <div class="t-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="t-year">Hoy · +26 años</div>
+            <div class="t-title">Referente del carnaval</div>
+            <p class="t-desc">Con más de dos décadas de historia, KLAMA es hoy sinónimo de espectáculo, cultura afro y orgullo caribeño. Su legado sigue creciendo generación tras generación.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlight card -->
+      <div class="historia-highlight">
+        <h4>El legado vive</h4>
+        <p>KLAMA no es solo una comparsa, es un puente entre África y el Caribe colombiano. Cada carnaval, sus bailarinas recrean ritos ancestrales que sobrevivieron siglos de historia y cruzaron océanos para florecer en las calles de Barranquilla.</p>
+        <p>El nombre KLAMA honra una danza sagrada del continente africano, resignificada y celebrada en el corazón del carnaval más grande de Colombia.</p>
+
+        <div class="stat-grid">
+          <div class="stat-box stat-box-purple">
+            <div class="stat-num">26+</div>
+            <div class="stat-label">Años de historia</div>
+          </div>
+          <div class="stat-box stat-box-green">
+            <div class="stat-num">🌍</div>
+            <div class="stat-label">Raíces africanas</div>
+          </div>
+          <div class="stat-box stat-box-yellow">
+            <div class="stat-num">1°</div>
+            <div class="stat-label">Barranquilla</div>
+          </div>
+          <div class="stat-box stat-box-white">
+            <div class="stat-num">26</div>
+            <div class="stat-label">Congos De Oro</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MERCH -->
+<section id="merch">
+  <div class="merch-inner">
+    <div class="merch-header" id="merch-header">
+      <div class="section-tag tag-yellow">Tienda oficial</div>
+      <h2 class="section-title">Merch KLAMA</h2>
+      <p>Luce los colores de la comparsa y lleva el espíritu del carnaval contigo todo el año.</p>
+    </div>
+
+    <div class="merch-grid">
+      <!-- Camiseta -->
+      <div class="merch-card">
+        <div class="merch-img merch-img-bg-purple">
+          <div class="merch-img-inner">
+            <img src="imagenes/CAMISETA.png" alt="KLAMA danza">
+          </div>
+        </div>
+        <div class="merch-info">
+          <div class="merch-name">Camiseta Oficial KLAMA</div>
+          <div class="merch-desc">Tela de alta calidad con el logo bordado de KLAMA. Disponible en tallas S – XXL. Colores morado, verde y blanco.</div>
+          <div class="merch-footer">
+            <span class="merch-price">$85.000</span>
+            <button class="btn-add" onclick="alert('¡Pronto disponible en nuestra tienda!')">Agregar 🛍️</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gorra -->
+      <div class="merch-card">
+        <div class="merch-img merch-img-bg-yellow">
+          <div class="merch-img-inner">
+            <img src="imagenes/GORRA.png" alt="KLAMA danza">
+          </div>
+        </div>
+        <div class="merch-info">
+          <div class="merch-name">Gorra KLAMA Morada</div>
+          <div class="merch-desc">Gorra snapback en morado fantasioso con bordado dorado del logo KLAMA. Ajustable talla única.</div>
+          <div class="merch-footer">
+            <span class="merch-price">$65.000</span>
+            <button class="btn-add" onclick="alert('¡Pronto disponible en nuestra tienda!')">Agregar 🛍️</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Abanico -->
+      <div class="merch-card">
+        <div class="merch-img merch-img-bg-green">
+          <div class="merch-img-inner">
+            <img src="imagenes/ABANICO.png" alt="KLAMA danza">
+          </div>
+        </div>
+        <div class="merch-info">
+          <div class="merch-name">Abanico de KLAMA</div>
+          <div class="merch-desc">Abanico artesanal con diseño exclusivo de la comparsa. Inspirado en la danza africana, con detalles en plumas y colores de la marca.</div>
+          <div class="merch-footer">
+            <span class="merch-price">$45.000</span>
+            <button class="btn-add" onclick="alert('¡Pronto disponible en nuestra tienda!')">Agregar 🛍️</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Comparsa del <span class="footer-accent">Carnaval de Barranquilla</span></p>
+  <p style="margin-top:6px;">Fundada por Wilman Pallares · Más de 26 años de historia</p>
+  <p style="margin-top:16px;font-size:11px;opacity:0.4;">© 2025 KLAMA – Todos los derechos reservados</p>
+</footer>
+
+<!-- REGISTER MODAL -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h2>Únete a KLAMA</h2>
+    <p class="sub">Regístrate y sé parte de la comparsa más vibrante del Carnaval de Barranquilla.</p>
+
+    <div class="form-group">
+      <label>Nombre completo</label>
+      <input type="text" placeholder="Ej. María Fernanda López">
+    </div>
+    <div class="form-group">
+      <label>Correo electrónico</label>
+      <input type="email" placeholder="tu@correo.com">
+    </div>
+    <div class="form-group">
+      <label>Teléfono</label>
+      <input type="tel" placeholder="+57 300 000 0000">
+    </div>
+    <div class="form-group">
+      <label>¿En qué te interesa participar?</label>
+      <select>
+        <option value="">Selecciona una opción…</option>
+        <option>Bailarina / Integrante de comparsa</option>
+        <option>Producción y logística</option>
+        <option>Diseño de vestuario</option>
+        <option>Música y percusión</option>
+        <option>Voluntariado</option>
+        <option>Solo quiero recibir noticias</option>
+      </select>
+    </div>
+    <button class="btn-submit" onclick="handleSubmit()">¡Registrarme ahora!</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
